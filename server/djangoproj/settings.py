@@ -30,11 +30,14 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'localhost',
-    'https://djleamen-8000.theianext-0-labs-prod-misc-tools-us-east-0.'
+    '127.0.0.1',
+    'https://nghgb0101-8000.theianext-0-labs-prod-misc-tools-us-east-0.'
     'proxy.cognitiveclass.ai'
 ]
 CSRF_TRUSTED_ORIGINS = [
-    'https://djleamen-8000.theianext-0-labs-prod-misc-tools-us-east-0.'
+    'http://localhost:8000',
+    'http://127.0.0.1:8000',
+    'https://nghgb0101-8000.theianext-0-labs-prod-misc-tools-us-east-0.'
     'proxy.cognitiveclass.ai'
 ]
 

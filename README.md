@@ -1,5 +1,9 @@
 # Car Dealership Portal
 
+- **Repository Name:** `fullstack_developer_capstone`
+- **Project Name:** Car Dealership Portal
+- **GitHub Repository:** https://github.com/nghgb0101/fullstack_developer_capstone
+
 From [IBM's Full Stack Application Development Capstone Project on Coursera](https://www.coursera.org/learn/ibm-cloud-native-full-stack-development-capstone)
 
 Demonstrates proficiency in:
