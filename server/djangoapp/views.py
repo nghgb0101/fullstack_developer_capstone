@@ -135,8 +135,8 @@ def add_review(request):
         try:
             post_review(data)
             return JsonResponse({"status": 200})
-        except Exception as err:
-            # Log the full exception server-side without exposing details to the client
+        except Exception:
+            # Log exception server-side without exposing details to client
             logger.exception("Error in posting review")
             return JsonResponse(
                 {"status": 401,
